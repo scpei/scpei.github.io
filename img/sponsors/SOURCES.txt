@@ -3,7 +3,7 @@ Logo sources (retrieved 2026-12-07)
 NSF: https://www.nsf.gov/themes/custom/nsf_theme/components/molecules/logo/logo-desktop.png
 NAIRR Pilot: original white SVG mark embedded in https://nairrpilot.org/
 Google Gemini: https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png
-Open Philanthropy: https://commons.wikimedia.org/wiki/File:Open_Philanthropy_logo.svg (original source: Open Philanthropy; retained historical name)
+Coefficient Giving: original logomark-full SVG symbol embedded in https://coefficientgiving.org/ (updated 2026-12-07)
 UMass Boston: https://www.umb.edu/media/umassboston/content-assets/images/branding-assets/UMass-Boston-Official-Logo.svg
 
 Marks retain their original artwork and proportions.
