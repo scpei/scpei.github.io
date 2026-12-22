@@ -6,4 +6,6 @@ Google Gemini: https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94
 Coefficient Giving: original logomark-full SVG symbol embedded in https://coefficientgiving.org/ (updated 2026-12-07)
 UMass Boston: https://www.umb.edu/media/umassboston/content-assets/images/branding-assets/UMass-Boston-Official-Logo.svg
 
+Modal: logos/modal-lockup-on-light.svg from https://modal-cdn.com/brand/modal-brand-kit.zip (official https://modal.com/brand)
+
 Marks retain their original artwork and proportions.
